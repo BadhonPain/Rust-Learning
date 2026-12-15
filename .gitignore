@@ -1,0 +1,22 @@
+
+# Rust installation directories
+.cargo/
+.rustup/
+
+# Rust build artifacts
+**/target/
+
+# Old projects - don't track
+calculator/
+game/
+
+# Environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
