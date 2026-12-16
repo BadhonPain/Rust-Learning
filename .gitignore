@@ -1,12 +1,12 @@
-
-# Rust installation directories
+# Local Rust installation
 .cargo/
 .rustup/
 
-# Rust build artifacts
+# Build artifacts
+target/
 **/target/
 
-# Old projects - don't track
+# Existing local projects
 calculator/
 game/
 
@@ -14,9 +14,7 @@ game/
 .env
 .env.*
 
-# OS files
+# Editor and OS files
+.vscode/
 .DS_Store
 Thumbs.db
-
-# Editor files
-.vscode/
