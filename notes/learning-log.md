@@ -25,5 +25,33 @@
 - Input validation
 - Idiomatic String handling
 
-### Next Session
-Functions, Control Flow and Loops.
+## Day 02 — 17 December 2026
+
+**Topic:** Functions and Expressions
+
+### Completed
+- Function declarations and calls
+- Parameters and arguments
+- Return types and implicit returns
+- Statements vs expressions
+- Conditional expressions
+- Recursive factorial
+- Grade Calculator mini-project
+- Rust standard input and parsing
+
+### Challenges
+- Handling equality in maximum calculations.
+- Correctly handling grading boundaries.
+- Understanding the difference between expressions and statements.
+
+### Improvements
+- Replaced unnecessary conditional returns with Boolean expressions.
+- Corrected maximum-of-three implementation.
+- Fixed grade thresholds and passing conditions.
+- Added boundary test cases.
+
+### Status
+Completed successfully.
+
+### Next topic
+Control flow, loops, and pattern matching.
