@@ -53,5 +53,40 @@
 ### Status
 Completed successfully.
 
-### Next topic
-Control flow, loops, and pattern matching.
+---
+
+## Day 03 — 18 December 2026
+
+**Topic:** Control Flow in Rust
+
+### Concepts Learned
+- `loop`, `while`, and `for`.
+- `break` and `continue`.
+- Returning values from loops.
+- Nested loops and loop labels.
+- `match` expressions.
+- Pattern matching, multiple patterns, and range patterns.
+
+### Practical Work
+- [x] Multiplication Table
+- [x] Prime Checker
+- [x] Menu-driven Calculator
+- [x] Unit tests for binary programs
+
+### Knowledge Check
+- Understood loop execution and termination.
+- Understood inclusive and exclusive ranges.
+- Practiced `continue`.
+- Reviewed exhaustive matching and catch-all patterns.
+
+### Challenges / Improvements
+- Initially misunderstood how a discarded loop result behaves.
+- Needed clarification about exhaustive `match` expressions.
+- Improved calculator menu validation and division-by-zero handling.
+- Learned to improve prime-checking efficiency using divisor bounds.
+
+### Status
+**Day 03 — Learning and practical exercises completed.**
+
+### Next Target
+Day 04 — Ownership, Move Semantics, `Copy`, and `Clone`.
