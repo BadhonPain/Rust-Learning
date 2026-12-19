@@ -88,5 +88,72 @@ Completed successfully.
 ### Status
 **Day 03 — Learning and practical exercises completed.**
 
-### Next Target
-Day 04 — Ownership, Move Semantics, `Copy`, and `Clone`.
+# Day 04 — Ownership
+
+**Date:** 19 December 2026  
+**Topic:** Ownership and Memory Management  
+**Status:** Learning completed; practical checks and GitHub workflow pending.
+
+### What I learned
+
+Today I learned one of Rust's most important concepts: **Ownership**.
+
+Topics covered:
+
+- The three fundamental ownership rules.
+- Stack and heap memory concepts behind ownership.
+- Move semantics and ownership transfer.
+- The `Copy` and `Clone` traits.
+- How ownership behaves when passing values to functions.
+- Scope and when values are dropped.
+- How tuples behave with the `Copy` trait.
+
+### Key concepts understood
+
+1. Every value in Rust has an owner.
+2. A value can have only one owner at a time.
+3. When the owner goes out of scope, the value is dropped.
+4. Types implementing `Copy` are copied rather than moved during assignment.
+5. Types such as `String` and `Vec<T>` do not implement `Copy`.
+6. `clone()` explicitly creates an independent copy of a value.
+7. Passing a non-Copy value to a function transfers ownership to the function parameter.
+8. A tuple implements `Copy` only when all its elements implement `Copy`.
+
+### Practical exercises
+
+Implemented and analyzed examples involving:
+
+- Copy vs Move.
+- Cloning String values.
+- Passing ownership to functions.
+- Scope and drop behavior.
+- Student record ownership.
+
+### Knowledge assessment
+
+- Ownership fundamentals: Understood.
+- Copy vs Move: Understood.
+- Clone vs Copy: Understood.
+- Function ownership: Understood.
+- Composite types and Copy semantics: 4/4 correct in the final assessment.
+
+**Mistake identified:** Initially classified `Vec<i32>` as Copy. Corrected after understanding that `Vec<T>` owns heap-allocated data and does not implement `Copy`.
+
+### Reflection
+
+Today I understood why Rust prevents multiple unintended owners of the same heap allocation. Ownership makes memory management safer without requiring a garbage collector.
+
+I also learned that a tuple's Copy behavior depends on every element inside it.
+
+### Next session
+
+**Day 05 — Borrowing**
+
+Planned topics:
+- References (`&T`)
+- Mutable references (`&mut T`)
+- Borrowing rules
+- Immutable and mutable borrowing
+- The relationship between ownership and borrowing
+
+**Personal note:** I was feeling unwell today, so the session took longer than expected. I focused on understanding the concepts rather than rushing through the schedule.
