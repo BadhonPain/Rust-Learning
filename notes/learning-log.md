@@ -145,15 +145,35 @@ Today I understood why Rust prevents multiple unintended owners of the same heap
 
 I also learned that a tuple's Copy behavior depends on every element inside it.
 
-### Next session
-
-**Day 05 — Borrowing**
-
-Planned topics:
-- References (`&T`)
-- Mutable references (`&mut T`)
-- Borrowing rules
-- Immutable and mutable borrowing
-- The relationship between ownership and borrowing
 
 **Personal note:** I was feeling unwell today, so the session took longer than expected. I focused on understanding the concepts rather than rushing through the schedule.
+
+## Day 05 — References and Borrowing
+
+**Date:** 20 December 2026
+
+### Topics Covered
+- References
+- Immutable borrowing
+- Mutable borrowing
+- Borrowing rules
+- Non-Lexical Lifetimes
+- &str vs &String
+- Borrowing in functions
+
+### Practical Work
+- Immutable borrowing experiment
+- Mutable borrowing experiment
+- Borrowing rules and NLL experiment
+- Function borrowing
+- Student Marks Manager
+
+### Key Learnings
+- References allow access without transferring ownership.
+- Multiple immutable references are allowed.
+- Only one active mutable reference is allowed.
+- NLL determines borrow lifetimes based on actual usage.
+- Mutable borrowing requires a mutable original variable.
+
+### Status
+Completed — exercises, mini-project and unit tests.
