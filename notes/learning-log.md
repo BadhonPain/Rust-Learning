@@ -177,3 +177,66 @@ I also learned that a tuple's Copy behavior depends on every element inside it.
 
 ### Status
 Completed — exercises, mini-project and unit tests.
+
+## Day 06 — Slices
+
+**Date:** 21 December 2026
+
+**Status:** Completed
+
+### Topics Covered
+
+- Introduction to slices.
+- String slices (`&str`).
+- Slice range syntax and indexing.
+- Array slices (`&[T]`).
+- UTF-8 byte indexing and character boundaries.
+- Passing slices to functions.
+- Useful methods: `iter()`, `max()`, `split_whitespace()`, and `chars()`.
+
+### Programs Implemented
+
+- `string_slices.rs`
+- `array_slices.rs`
+- `slice_functions.rs`
+- `text_analyzer.rs`
+
+### Exercises Completed
+
+1. Predicted the output of string slicing operations.
+2. Practiced array slicing and understood that slices don't transfer ownership.
+3. Implemented `find_max()` using an integer slice.
+4. Explained the differences between `String`, `&str`, `&[i32]`, and `&[i32; 5]`.
+5. Built a Text Analyzer mini-project.
+6. Implemented `count_long_words()` and tested multiple edge cases.
+
+### Key Learnings
+
+- A slice borrows a contiguous portion of an existing collection.
+- String slices use byte offsets, so UTF-8 character boundaries matter.
+- Array slices can work with collections of different lengths.
+- Functions accepting slices are more flexible than functions accepting references to fixed-size arrays.
+- Returning `&str` allows a function to return borrowed text without allocating a new `String`.
+- `split_whitespace()` handles multiple spaces, tabs, and newlines.
+- `String::len()` and `str::len()` count bytes, while `chars().count()` counts Unicode scalar values.
+
+### Challenges / Improvements
+
+- Initially, the Text Analyzer had edge cases involving empty input, strings without spaces, and multiple spaces.
+- Improved the implementation using `split_whitespace()`.
+- Learned to distinguish byte length from Unicode character count.
+- Practiced checking expected outputs instead of blindly trusting test cases.
+
+### Reflection
+
+Today I strengthened my understanding of borrowing by learning how slices provide access to specific portions of strings and arrays without transferring ownership.
+
+I also learned how to write more flexible functions using `&str` and `&[i32]`.
+
+The Text Analyzer mini-project helped connect slices, iterators, borrowing, and tuples in a practical implementation.
+
+### Next Session
+
+**Day 07 — Structs**
+
+Learn how to organize related data using structs, work with fields, and implement methods using `impl` blocks.
