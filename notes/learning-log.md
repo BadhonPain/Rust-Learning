@@ -235,8 +235,82 @@ I also learned how to write more flexible functions using `&str` and `&[i32]`.
 
 The Text Analyzer mini-project helped connect slices, iterators, borrowing, and tuples in a practical implementation.
 
-### Next Session
 
-**Day 07 — Structs**
+## Day 07 — Structs
 
-Learn how to organize related data using structs, work with fields, and implement methods using `impl` blocks.
+**Date:** 22 December 2026
+
+**Status:** Completed
+
+### Topics Learned
+
+- Struct definitions and instances.
+- Named-field structs.
+- Field access using the dot operator.
+- Mutable struct instances.
+- Struct update syntax.
+- Tuple structs.
+- Unit-like structs.
+- Debug trait and formatting.
+- Implementing methods using `impl`.
+- Immutable and mutable method receivers.
+- Associated functions.
+- `Self` versus `self`.
+- Ownership and partial moves in structs.
+
+### Exercises Completed
+
+**Exercise 1: Student Information**
+- Created three Student instances.
+- Displayed student information using Debug formatting.
+- Accessed individual fields.
+
+**Exercise 2: Employee**
+- Created an Employee struct.
+- Updated salary and experience using a mutable instance.
+
+**Exercise 3: Rectangle**
+- Implemented a tuple struct.
+- Created an area-calculation method.
+
+**Exercise 4: Bank Account**
+- Implemented deposit, withdrawal, and balance methods.
+- Tested successful and unsuccessful transactions.
+- Rejected negative transaction amounts.
+
+### Independent Project: Student Management System
+
+Implemented:
+- Student constructor.
+- Marks validation.
+- Student information display.
+- Pass/fail checking.
+- Marks updating.
+- Grade calculation.
+- Highest-scoring student selection.
+
+### Important Concepts Reinforced
+
+- Struct fields follow Rust ownership rules.
+- Moving a String field can cause a partial move.
+- Borrowing allows access without transferring ownership.
+- Mutable methods require mutable instances.
+- Associated functions can create instances without an existing instance.
+- References can be returned without cloning data.
+
+### Challenges / Areas to Improve
+
+- Understanding `Self` versus `self`.
+- Understanding partial moves.
+- Learning more idiomatic iterator methods in future lessons.
+- Improving validation and error handling.
+
+### Reflection
+
+Today I learned how to organize related data using custom types and attach behavior to those types through methods.
+
+I successfully combined structs with ownership, borrowing, slices, loops, and conditional statements.
+
+I also implemented a small Student Management System independently.
+
+**Next session:** Day 08 — Enums and Pattern Matching.
