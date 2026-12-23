@@ -1,5 +1,6 @@
-
 # Day 08 — Enums and Pattern Matching
+
+**Date:** 22 December 2026  
 
 ## 1. Enums
 
