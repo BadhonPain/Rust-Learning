@@ -316,6 +316,8 @@ I also implemented a small Student Management System independently.
 
 ## Day 08 — Enums and Pattern Matching
 
+**Date:** 23 December 2026
+
 **Status:** Completed
 
 ### Topics Covered
