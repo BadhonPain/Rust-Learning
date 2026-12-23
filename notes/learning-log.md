@@ -313,4 +313,38 @@ I successfully combined structs with ownership, borrowing, slices, loops, and co
 
 I also implemented a small Student Management System independently.
 
-**Next session:** Day 08 — Enums and Pattern Matching.
+
+## Day 08 — Enums and Pattern Matching
+
+**Status:** Completed
+
+### Topics Covered
+- Enum declarations and variants
+- Enums with associated data
+- `match` expressions
+- Pattern matching and destructuring
+- Wildcard pattern `_`
+- `if let`
+- `Option<T>`, `Some(T)`, and `None`
+- Matching enum values by reference
+
+### Practical Implementation
+Built a University Enrollment System using:
+- `Student` and `Course` structs
+- `EnrollmentStatus` enum
+- Course enrollment and searching
+- Student status updates
+- Active-status checking
+- Pattern matching for student information
+
+### Validation
+- Created two independent student instances.
+- Added different courses to each student.
+- Suspended and re-enrolled one student.
+- Completed the other student.
+- Verified independence using `assert!`.
+
+**Result:** All student independence tests passed.
+
+### Learning Reflection
+Understood how enums represent multiple possible states and how pattern matching handles each state. Practiced combining structs, enums, ownership, borrowing, and `Option<T>` in a practical project.
