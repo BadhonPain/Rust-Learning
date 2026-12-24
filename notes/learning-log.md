@@ -350,3 +350,51 @@ Built a University Enrollment System using:
 
 ### Learning Reflection
 Understood how enums represent multiple possible states and how pattern matching handles each state. Practiced combining structs, enums, ownership, borrowing, and `Option<T>` in a practical project.
+
+## Day 09 — Error Handling
+
+**Date:** 24 December 2026  
+
+**Topic:** Result, Error Handling and Error Propagation
+
+**Status:** Completed after practical implementation and review.
+
+### Concepts covered
+- Result<T, E>
+- Ok and Err
+- Handling Result with match
+- unwrap() and expect()
+- The ? operator
+- parse()
+- map_err()
+- Error propagation across functions
+
+### Exercises completed
+- Safe division using Result.
+- String-to-integer conversion.
+- Square calculation with error propagation.
+- Student Registration System.
+
+### Practical implementation
+Developed a Student Registration System using:
+
+- Structs to represent Student information.
+- Separate functions for age and CGPA validation.
+- Result<Student, String> for returning structured data.
+- Early returns for validation failures.
+- Error propagation using ?.
+- Struct destructuring with match.
+
+### Important improvements identified
+- Simplified name validation.
+- Used map_err() and ? instead of repetitive match statements.
+- Handled NaN in floating-point CGPA validation.
+- Improved error messages and input normalization.
+
+### Learning outcome
+
+Understood how Rust handles recoverable errors explicitly and how errors can propagate through multiple functions without unnecessarily panicking.
+
+### Next session
+
+Day 10 — Collections in Rust (Vec<T>, String and HashMap<K, V>).
